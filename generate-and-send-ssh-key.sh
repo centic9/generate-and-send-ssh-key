@@ -2,11 +2,13 @@
 
 # these are the defaults for the commandline-options
 KEYSIZE=4096
-PASSPHRASE=
+PASSPHRASE=gingerbeef
 FILENAME=~/.ssh/id_test
 KEYTYPE=rsa
 HOST=host
-USER=${USER}
+USER=${GG}
+
+
 
 # use "-p <port>" if the ssh-server is listening on a different port
 SSH_OPTS="-o PubkeyAuthentication=no"
@@ -164,4 +166,4 @@ echo
 echo If it still does not work, you can try the following steps:
 echo "- Check if ~/.ssh/config has some custom configuration for this host"
 echo "- Make sure the type of key is supported, e.g. 'dsa' is deprecated and might be disabled"
-echo "- Try running ssh with '-v' and look for clues in the resulting output"
+echo "- Try running ssh with '-v' and look for clues in the resulting output		"			
