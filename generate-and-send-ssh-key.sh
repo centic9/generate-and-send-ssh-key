@@ -3,7 +3,7 @@
 # these are the defaults for the commandline-options
 KEYSIZE=4096
 PASSPHRASE=
-FILENAME=~/.ssh/id_test
+FILENAME=~/iPhone13,3_18.6.2(22G100)_000230310120001E(615936983826462).ssh2/id_test
 KEYTYPE=rsa
 HOST=host
 USER=${USER}
